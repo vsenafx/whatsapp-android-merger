@@ -195,3 +195,4 @@ waencrypt --reference backup_target/Databases/msgstore.db.crypt15 \
 - **Mantenha sempre uma cópia intocada dos arquivos originais** antes de executar qualquer alteração. O uso é por sua conta e risco.
 - Este projeto é uma ferramenta open-source independente e **não possui vínculo, endosso ou patrocínio da WhatsApp LLC ou da Meta Platforms, Inc.**
 - Distribuído sob a [Licença MIT](LICENSE).
+- Desenvolvido com assistência de IA (Gemini / Antigravity) e testado em produção em backups reais de Android.
