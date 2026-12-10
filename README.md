@@ -195,4 +195,4 @@ waencrypt --reference backup_target/Databases/msgstore.db.crypt15 \
 - **Always keep untouched backups** of your original databases, keys, and media before running any operation. You are solely responsible for your data.
 - This project is independent open-source software and is **not affiliated with, endorsed by, or sponsored by WhatsApp LLC or Meta Platforms, Inc.**
 - Released under the [MIT License](LICENSE).
-Developed with AI assistance (Gemini / Antigravity) and production-tested on real Android backups.
+- Developed with AI assistance (Gemini / Antigravity) and production-tested on real Android backups.
