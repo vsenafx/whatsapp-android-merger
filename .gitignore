@@ -1,0 +1,22 @@
+# WhatsApp databases, encrypted backups, keys, and stats
+*.db
+*.db-wal
+*.db-shm
+*.crypt*
+*.key
+*.json
+
+# Working and backup directories
+raw_backup/
+backup_source/
+backup_target/
+work/
+output/
+
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment secrets
+.env
